@@ -1,0 +1,1964 @@
+{
+  "name": "SemanticModel",
+  "compatibilityLevel": 1200,
+  "model": {
+    "culture": "en-US",
+    "dataSources": [
+      {
+        "name": "SqlServer MOHAMED-ASHRAF UkRoadsDB",
+        "connectionString": "Provider=SQLOLEDB;Data Source=MOHAMED-ASHRAF;Initial Catalog=UkRoadsDB;Persist Security Info=true;User ID=mo;Integrated Security=SSPI",
+        "impersonationMode": "impersonateServiceAccount",
+        "annotations": [
+          {
+            "name": "ConnectionEditUISource",
+            "value": "SqlServer"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "Casualty Profile",
+        "columns": [
+          {
+            "name": "casualty_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "casualty_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "casualty_class_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "casualty_class_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "casualty_class_name",
+            "dataType": "string",
+            "sourceColumn": "casualty_class_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "sex_of_casualty_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "sex_of_casualty_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "sex_of_casualty_name",
+            "dataType": "string",
+            "sourceColumn": "sex_of_casualty_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "age_band_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "age_band_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "age_band_name",
+            "dataType": "string",
+            "sourceColumn": "age_band_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "casualty_type_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "casualty_type_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "casualty_type_name",
+            "dataType": "string",
+            "sourceColumn": "casualty_type_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "pedestrian_location_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "pedestrian_location_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "pedestrian_location_name",
+            "dataType": "string",
+            "sourceColumn": "pedestrian_location_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "pedestrian_movement_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "pedestrian_movement_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "pedestrian_movement_name",
+            "dataType": "string",
+            "sourceColumn": "pedestrian_movement_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "car_passenger_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "car_passenger_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "car_passenger_name",
+            "dataType": "string",
+            "sourceColumn": "car_passenger_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "is_escooter",
+            "dataType": "boolean",
+            "sourceColumn": "is_escooter",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "sourceProviderType": "Boolean"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Casualty Profile",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_casualty].*   FROM [dwh].[dim_casualty] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_casualty].*   FROM [dwh].[dim_casualty] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_casualty"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Conditions",
+        "columns": [
+          {
+            "name": "conditions_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "conditions_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "light_conditions_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "light_conditions_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "light_conditions_name",
+            "dataType": "string",
+            "sourceColumn": "light_conditions_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "weather_conditions_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "weather_conditions_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "weather_conditions_name",
+            "dataType": "string",
+            "sourceColumn": "weather_conditions_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "road_surface_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "road_surface_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "road_surface_name",
+            "dataType": "string",
+            "sourceColumn": "road_surface_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "carriageway_hazards_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "carriageway_hazards_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "carriageway_hazards_name",
+            "dataType": "string",
+            "sourceColumn": "carriageway_hazards_name",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Conditions",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_conditions].*   FROM [dwh].[dim_conditions] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_conditions].*   FROM [dwh].[dim_conditions] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_conditions"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Date",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "date_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "full_date",
+            "dataType": "dateTime",
+            "isKey": true,
+            "sourceColumn": "full_date",
+            "formatString": "yyyy-MM-dd",
+            "sourceProviderType": "WChar",
+            "annotations": [
+              {
+                "name": "Format",
+                "value": "<Format Format=\"DateTimeCustom\"><DateTimes><DateTime LCID=\"1033\" Group=\"ShortDate\" FormatString=\"yyyy-MM-dd\" /></DateTimes></Format>"
+              }
+            ]
+          },
+          {
+            "name": "year",
+            "dataType": "string",
+            "sourceColumn": "year",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "quarter_number",
+            "dataType": "int64",
+            "sourceColumn": "quarter_number",
+            "sourceProviderType": "UnsignedTinyInt"
+          },
+          {
+            "name": "quarter_name",
+            "dataType": "string",
+            "sourceColumn": "quarter_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "month_number",
+            "dataType": "int64",
+            "sourceColumn": "month_number",
+            "sourceProviderType": "UnsignedTinyInt"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "sourceColumn": "month_name",
+            "sortByColumn": "month_number",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "year_month",
+            "dataType": "string",
+            "sourceColumn": "year_month",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_of_year",
+            "dataType": "int64",
+            "sourceColumn": "week_of_year",
+            "sourceProviderType": "UnsignedTinyInt"
+          },
+          {
+            "name": "day_of_month",
+            "dataType": "int64",
+            "sourceColumn": "day_of_month",
+            "sourceProviderType": "UnsignedTinyInt"
+          },
+          {
+            "name": "day_of_week_number",
+            "dataType": "int64",
+            "sourceColumn": "day_of_week_number",
+            "sourceProviderType": "UnsignedTinyInt"
+          },
+          {
+            "name": "day_name",
+            "dataType": "string",
+            "sourceColumn": "day_name",
+            "sortByColumn": "day_of_week_number",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "is_weekend",
+            "dataType": "boolean",
+            "sourceColumn": "is_weekend",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "sourceProviderType": "Boolean"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Date",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_date].*   FROM [dwh].[dim_date] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date",
+            "levels": [
+              {
+                "name": "quarter_name",
+                "ordinal": 1,
+                "column": "quarter_name"
+              },
+              {
+                "name": "year",
+                "ordinal": 0,
+                "column": "year"
+              },
+              {
+                "name": "month_name",
+                "ordinal": 2,
+                "column": "month_name"
+              },
+              {
+                "name": "full_date",
+                "ordinal": 3,
+                "column": "full_date"
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_date].*   FROM [dwh].[dim_date] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_date"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Driver Deprivation",
+        "columns": [
+          {
+            "name": "deprivation_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "deprivation_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "deprivation_name",
+            "dataType": "string",
+            "sourceColumn": "deprivation_name",
+            "sourceProviderType": "Char"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Driver Deprivation",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_deprivation].*   FROM [dwh].[dim_deprivation] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_deprivation].*   FROM [dwh].[dim_deprivation] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_deprivation"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Driver",
+        "columns": [
+          {
+            "name": "driver_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "driver_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "sex_of_driver_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "sex_of_driver_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "sex_of_driver_name",
+            "dataType": "string",
+            "sourceColumn": "sex_of_driver_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "age_band_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "age_band_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "age_band_name",
+            "dataType": "string",
+            "sourceColumn": "age_band_name",
+            "sortByColumn": "age_band_code",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Driver",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_driver].*   FROM [dwh].[dim_driver] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_driver].*   FROM [dwh].[dim_driver] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_driver"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Casualty Enhanced Severity",
+        "columns": [
+          {
+            "name": "enhanced_severity_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "enhanced_severity_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "enhanced_severity_name",
+            "dataType": "string",
+            "sourceColumn": "enhanced_severity_name",
+            "sourceProviderType": "Char"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Casualty Enhanced Severity",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_enhanced_severity].*   FROM [dwh].[dim_enhanced_severity] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_enhanced_severity].*   FROM [dwh].[dim_enhanced_severity] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_enhanced_severity"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Junction",
+        "columns": [
+          {
+            "name": "junction_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "junction_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "junction_detail_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "junction_detail_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "junction_detail_name",
+            "dataType": "string",
+            "sourceColumn": "junction_detail_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "junction_control_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "junction_control_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "junction_control_name",
+            "dataType": "string",
+            "sourceColumn": "junction_control_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "pedestrian_crossing_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "pedestrian_crossing_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "pedestrian_crossing_name",
+            "dataType": "string",
+            "sourceColumn": "pedestrian_crossing_name",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Junction",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_junction].*   FROM [dwh].[dim_junction] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_junction].*   FROM [dwh].[dim_junction] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_junction"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Location",
+        "columns": [
+          {
+            "name": "location_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "location_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "police_force_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "police_force_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "police_force_name",
+            "dataType": "string",
+            "sourceColumn": "police_force_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "local_authority_ons_code",
+            "dataType": "string",
+            "isHidden": true,
+            "sourceColumn": "local_authority_ons_code",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "local_authority_name",
+            "dataType": "string",
+            "sourceColumn": "local_authority_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "urban_or_rural_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "urban_or_rural_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "urban_or_rural_name",
+            "dataType": "string",
+            "sourceColumn": "urban_or_rural_name",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Location",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_location].*   FROM [dwh].[dim_location] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Location",
+            "levels": [
+              {
+                "name": "police_force_name",
+                "ordinal": 0,
+                "column": "police_force_name"
+              },
+              {
+                "name": "local_authority_name",
+                "ordinal": 1,
+                "column": "local_authority_name"
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_location].*   FROM [dwh].[dim_location] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_location"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Road",
+        "columns": [
+          {
+            "name": "road_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "road_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "road_type_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "road_type_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "road_type_name",
+            "dataType": "string",
+            "sourceColumn": "road_type_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "first_road_class_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "first_road_class_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "first_road_class_name",
+            "dataType": "string",
+            "sourceColumn": "first_road_class_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "second_road_class_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "second_road_class_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "second_road_class_name",
+            "dataType": "string",
+            "sourceColumn": "second_road_class_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "speed_limit_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "speed_limit_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "speed_limit_name",
+            "dataType": "string",
+            "sourceColumn": "speed_limit_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "trunk_road_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "trunk_road_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "trunk_road_name",
+            "dataType": "string",
+            "sourceColumn": "trunk_road_name",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Road",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_road].*   FROM [dwh].[dim_road] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_road].*   FROM [dwh].[dim_road] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_road"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Collision Severity",
+        "columns": [
+          {
+            "name": "severity_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "severity_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "severity_name",
+            "dataType": "string",
+            "sourceColumn": "severity_name",
+            "sortByColumn": "severity_key",
+            "sourceProviderType": "Char"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Collision Severity",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_severity].*   FROM [dwh].[dim_severity] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_severity].*   FROM [dwh].[dim_severity] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_severity"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Time",
+        "columns": [
+          {
+            "name": "time_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "time_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "hour_24",
+            "dataType": "int64",
+            "sourceColumn": "hour_24",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "hour_label",
+            "dataType": "string",
+            "sourceColumn": "hour_label",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "time_band",
+            "dataType": "string",
+            "sourceColumn": "time_band",
+            "sortByColumn": "Band Order",
+            "sourceProviderType": "Char"
+          },
+          {
+            "type": "calculated",
+            "name": "Band Order",
+            "dataType": "int64",
+            "isDataTypeInferred": true,
+            "expression": [
+              "SWITCH(TRUE(),",
+              "    [hour_24] <= 5, 1,",
+              "    [hour_24] = 6, 2,",
+              "    [hour_24] <= 9, 3,",
+              "    [hour_24] <= 15, 4,",
+              "    [hour_24] <= 18, 5,",
+              "    [hour_24] <= 23, 6, 7)"
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Time",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_time].*   FROM [dwh].[dim_time] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Time",
+            "levels": [
+              {
+                "name": "time_band",
+                "ordinal": 0,
+                "column": "time_band"
+              },
+              {
+                "name": "hour_label",
+                "ordinal": 1,
+                "column": "hour_label"
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_time].*   FROM [dwh].[dim_time] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_time"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Vehicle Type",
+        "columns": [
+          {
+            "name": "vehicle_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "vehicle_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "vehicle_type_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "vehicle_type_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "vehicle_type_name",
+            "dataType": "string",
+            "sourceColumn": "vehicle_type_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "propulsion_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "propulsion_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "propulsion_name",
+            "dataType": "string",
+            "sourceColumn": "propulsion_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "journey_purpose_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "journey_purpose_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "journey_purpose_name",
+            "dataType": "string",
+            "sourceColumn": "journey_purpose_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "is_escooter",
+            "dataType": "boolean",
+            "sourceColumn": "is_escooter",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "sourceProviderType": "Boolean"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Vehicle Type",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_vehicle].*   FROM [dwh].[dim_vehicle] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_vehicle].*   FROM [dwh].[dim_vehicle] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_vehicle"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Vehicle Impact",
+        "columns": [
+          {
+            "name": "impact_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "impact_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "first_point_of_impact_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "first_point_of_impact_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "first_point_of_impact_name",
+            "dataType": "string",
+            "sourceColumn": "first_point_of_impact_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "skidding_overturning_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "skidding_overturning_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "skidding_overturning_name",
+            "dataType": "string",
+            "sourceColumn": "skidding_overturning_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "hit_object_in_carriageway_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "hit_object_in_carriageway_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "hit_object_in_carriageway_name",
+            "dataType": "string",
+            "sourceColumn": "hit_object_in_carriageway_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "leaving_carriageway_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "leaving_carriageway_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "leaving_carriageway_name",
+            "dataType": "string",
+            "sourceColumn": "leaving_carriageway_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "hit_object_off_carriageway_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "hit_object_off_carriageway_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "hit_object_off_carriageway_name",
+            "dataType": "string",
+            "sourceColumn": "hit_object_off_carriageway_name",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Vehicle Impact",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_vehicle_impact].*   FROM [dwh].[dim_vehicle_impact] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_vehicle_impact].*   FROM [dwh].[dim_vehicle_impact] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_vehicle_impact"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Vehicle Movement",
+        "columns": [
+          {
+            "name": "movement_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "movement_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "manoeuvre_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "manoeuvre_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "manoeuvre_name",
+            "dataType": "string",
+            "sourceColumn": "manoeuvre_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "direction_from_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "direction_from_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "direction_from_name",
+            "dataType": "string",
+            "sourceColumn": "direction_from_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "direction_to_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "direction_to_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "direction_to_name",
+            "dataType": "string",
+            "sourceColumn": "direction_to_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "restricted_lane_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "restricted_lane_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "restricted_lane_name",
+            "dataType": "string",
+            "sourceColumn": "restricted_lane_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "junction_location_code",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "junction_location_code",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "junction_location_name",
+            "dataType": "string",
+            "sourceColumn": "junction_location_name",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Vehicle Movement",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[dim_vehicle_movement].*   FROM [dwh].[dim_vehicle_movement] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[dim_vehicle_movement].*   FROM [dwh].[dim_vehicle_movement] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_vehicle_movement"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Casualties",
+        "columns": [
+          {
+            "name": "collision_index",
+            "dataType": "string",
+            "sourceColumn": "collision_index",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "vehicle_reference",
+            "dataType": "int64",
+            "sourceColumn": "vehicle_reference",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "casualty_reference",
+            "dataType": "int64",
+            "sourceColumn": "casualty_reference",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "date_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "location_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "location_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "casualty_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "casualty_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "casualty_severity_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "casualty_severity_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "enhanced_severity_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "enhanced_severity_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "deprivation_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "deprivation_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "casualty_count",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "casualty_count",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "age_of_casualty",
+            "dataType": "int64",
+            "sourceColumn": "age_of_casualty",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "casualty_adjusted_serious",
+            "dataType": "double",
+            "sourceColumn": "casualty_adjusted_serious",
+            "sourceProviderType": "Numeric"
+          },
+          {
+            "name": "casualty_adjusted_slight",
+            "dataType": "double",
+            "sourceColumn": "casualty_adjusted_slight",
+            "sourceProviderType": "Numeric"
+          },
+          {
+            "name": "is_injury_based",
+            "dataType": "boolean",
+            "sourceColumn": "is_injury_based",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "sourceProviderType": "Boolean"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Casualties",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[fact_casualty].*   FROM [dwh].[fact_casualty] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[fact_casualty].*   FROM [dwh].[fact_casualty] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "fact_casualty"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Collisions",
+        "columns": [
+          {
+            "name": "collision_index",
+            "dataType": "string",
+            "sourceColumn": "collision_index",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "date_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "time_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "time_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "location_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "location_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "road_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "road_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "junction_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "junction_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "conditions_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "conditions_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "severity_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "severity_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "enhanced_severity_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "enhanced_severity_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "first_road_number",
+            "dataType": "int64",
+            "sourceColumn": "first_road_number",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "second_road_number",
+            "dataType": "int64",
+            "sourceColumn": "second_road_number",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "latitude",
+            "dataType": "double",
+            "sourceColumn": "latitude",
+            "sourceProviderType": "Numeric"
+          },
+          {
+            "name": "longitude",
+            "dataType": "double",
+            "sourceColumn": "longitude",
+            "sourceProviderType": "Numeric"
+          },
+          {
+            "name": "collision_count",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "collision_count",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "number_of_vehicles",
+            "dataType": "int64",
+            "sourceColumn": "number_of_vehicles",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "number_of_casualties",
+            "dataType": "int64",
+            "sourceColumn": "number_of_casualties",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "collision_adjusted_serious",
+            "dataType": "double",
+            "sourceColumn": "collision_adjusted_serious",
+            "sourceProviderType": "Numeric"
+          },
+          {
+            "name": "collision_adjusted_slight",
+            "dataType": "double",
+            "sourceColumn": "collision_adjusted_slight",
+            "sourceProviderType": "Numeric"
+          },
+          {
+            "name": "is_injury_based",
+            "dataType": "boolean",
+            "sourceColumn": "is_injury_based",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "sourceProviderType": "Boolean"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Collisions",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[fact_collision].*   FROM [dwh].[fact_collision] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[fact_collision].*   FROM [dwh].[fact_collision] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "fact_collision"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Vehicles",
+        "columns": [
+          {
+            "name": "collision_index",
+            "dataType": "string",
+            "sourceColumn": "collision_index",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "vehicle_reference",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "vehicle_reference",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "date_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "location_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "location_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "collision_severity_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "collision_severity_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "vehicle_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "vehicle_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "driver_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "driver_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "movement_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "movement_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "impact_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "impact_key",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "driver_deprivation_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "driver_deprivation_key",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "vehicle_count",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "vehicle_count",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "age_of_driver",
+            "dataType": "int64",
+            "sourceColumn": "age_of_driver",
+            "sourceProviderType": "SmallInt"
+          },
+          {
+            "name": "age_of_vehicle",
+            "dataType": "int64",
+            "sourceColumn": "age_of_vehicle",
+            "sourceProviderType": "SmallInt"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Vehicles",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dwh].[fact_vehicle].*   FROM [dwh].[fact_vehicle] ",
+              "dataSource": "SqlServer MOHAMED-ASHRAF UkRoadsDB"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dwh].[fact_vehicle].*   FROM [dwh].[fact_vehicle] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "fact_vehicle"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dwh"
+          }
+        ]
+      },
+      {
+        "name": "Casualty Severity",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "severity_key",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "isHidden": true,
+            "sourceColumn": "Collision Severity[severity_key]"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "severity_name",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "Collision Severity[severity_name]"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "CalculatedTable 1",
+            "source": {
+              "type": "calculated",
+              "expression": "'Collision Severity'"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Casualty Deprivation",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "deprivation_key",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "isHidden": true,
+            "sourceColumn": "Driver Deprivation[deprivation_key]"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "deprivation_name",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "Driver Deprivation[deprivation_name]",
+            "sortByColumn": "deprivation_key"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "CalculatedTable 1",
+            "source": {
+              "type": "calculated",
+              "expression": "'Driver Deprivation'"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Value",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Value]"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "CalculatedTable 1",
+            "source": {
+              "type": "calculated",
+              "expression": "{0}"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Collisions",
+            "expression": "SUM(Collisions[collision_count])"
+          },
+          {
+            "name": "Vehicles",
+            "expression": "SUM(Vehicles[vehicle_count])",
+            "formatString": "0"
+          },
+          {
+            "name": "Casualties",
+            "expression": "SUM(Casualties[casualty_count])",
+            "formatString": "0"
+          },
+          {
+            "name": "Fatal Casualties",
+            "expression": "CALCULATE([Casualties], 'Casualty Severity'[severity_name] = \"Fatal\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Serious Casualties",
+            "expression": "CALCULATE([Casualties], 'Casualty Severity'[severity_name] = \"Serious\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Slight Casualties",
+            "expression": "CALCULATE([Casualties], 'Casualty Severity'[severity_name] = \"Slight\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Fatal Collisions",
+            "expression": "CALCULATE([Collisions], 'Collision Severity'[severity_name] = \"Fatal\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Serious Collisions",
+            "expression": "CALCULATE([Collisions], 'Collision Severity'[severity_name] = \"Serious\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Slight Collisions",
+            "expression": "CALCULATE([Collisions], 'Collision Severity'[severity_name] = \"Slight\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Casualties per Collision",
+            "expression": "DIVIDE([Casualties], [Collisions])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Fatal or Serious Share",
+            "expression": "DIVIDE([Fatal Casualties] + [Serious Casualties], [Casualties])",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Adjusted Serious Casualties",
+            "expression": "SUM(Casualties[casualty_adjusted_serious])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Adjusted Slight Casualties",
+            "expression": "SUM(Casualties[casualty_adjusted_slight])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Adjusted Serious Collisions",
+            "expression": "SUM(Collisions[collision_adjusted_serious])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Injury-Based Share",
+            "expression": "DIVIDE(CALCULATE(COUNTROWS(Collisions), Collisions[is_injury_based] = TRUE()), COUNTROWS(Collisions))",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Casualties PY",
+            "expression": "CALCULATE([Casualties], SAMEPERIODLASTYEAR('Date'[full_date]))",
+            "formatString": "0"
+          },
+          {
+            "name": "Casualties YoY %",
+            "expression": "DIVIDE([Casualties] - [Casualties PY], [Casualties PY])",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Collisions PY",
+            "expression": "CALCULATE([Collisions], SAMEPERIODLASTYEAR('Date'[full_date]))",
+            "formatString": "0"
+          },
+          {
+            "name": "Collisions YoY %",
+            "expression": "DIVIDE([Collisions] - [Collisions PY], [Collisions PY])",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Avg Driver Age",
+            "expression": "AVERAGE(Vehicles[age_of_driver])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Avg Vehicle Age",
+            "expression": "AVERAGE(Vehicles[age_of_vehicle])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Avg Casualty Age",
+            "expression": "AVERAGE(Casualties[age_of_casualty])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "E-scooter Casualties",
+            "expression": "CALCULATE([Casualties], 'Casualty Profile'[is_escooter] = TRUE())",
+            "formatString": "0"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "1f5dab5c-fcbb-4751-82ce-16ea336a5551",
+        "fromTable": "Collisions",
+        "fromColumn": "date_key",
+        "toTable": "Date",
+        "toColumn": "date_key"
+      },
+      {
+        "name": "a4ecb72e-4ecf-4f87-92fc-e9c1689616c1",
+        "fromTable": "Collisions",
+        "fromColumn": "location_key",
+        "toTable": "Location",
+        "toColumn": "location_key"
+      },
+      {
+        "name": "64d319e6-80f4-40ac-9ddb-e6b8263ebaa6",
+        "fromTable": "Casualties",
+        "fromColumn": "casualty_key",
+        "toTable": "Casualty Profile",
+        "toColumn": "casualty_key"
+      },
+      {
+        "name": "2bfeb43d-329d-4789-b451-790e3eb1051a",
+        "fromTable": "Collisions",
+        "fromColumn": "conditions_key",
+        "toTable": "Conditions",
+        "toColumn": "conditions_key"
+      },
+      {
+        "name": "757ba958-2c58-4096-9baf-167691813030",
+        "fromTable": "Collisions",
+        "fromColumn": "junction_key",
+        "toTable": "Junction",
+        "toColumn": "junction_key"
+      },
+      {
+        "name": "063dd063-ae75-4ddf-b539-1d93a932a36e",
+        "fromTable": "Collisions",
+        "fromColumn": "road_key",
+        "toTable": "Road",
+        "toColumn": "road_key"
+      },
+      {
+        "name": "05266eb9-8b9e-4ee8-9b45-9a805b8ab5c1",
+        "fromTable": "Collisions",
+        "fromColumn": "severity_key",
+        "toTable": "Collision Severity",
+        "toColumn": "severity_key"
+      },
+      {
+        "name": "29ba329b-aeb2-4ac2-8971-1474cdbe3d3a",
+        "fromTable": "Collisions",
+        "fromColumn": "time_key",
+        "toTable": "Time",
+        "toColumn": "time_key"
+      },
+      {
+        "name": "805a2963-eb31-446d-8736-00215d0b39f4",
+        "fromTable": "Vehicles",
+        "fromColumn": "driver_deprivation_key",
+        "toTable": "Driver Deprivation",
+        "toColumn": "deprivation_key"
+      },
+      {
+        "name": "da66e4b1-3085-4d7a-871a-a4f534174a20",
+        "fromTable": "Vehicles",
+        "fromColumn": "driver_key",
+        "toTable": "Driver",
+        "toColumn": "driver_key"
+      },
+      {
+        "name": "cb832266-7223-434a-8c7c-696735540374",
+        "fromTable": "Vehicles",
+        "fromColumn": "vehicle_key",
+        "toTable": "Vehicle Type",
+        "toColumn": "vehicle_key"
+      },
+      {
+        "name": "5886270a-e1c8-43b1-8400-48498b1e0b88",
+        "fromTable": "Vehicles",
+        "fromColumn": "impact_key",
+        "toTable": "Vehicle Impact",
+        "toColumn": "impact_key"
+      },
+      {
+        "name": "2c6c8536-5271-4fa3-a77c-10de67f07f60",
+        "fromTable": "Vehicles",
+        "fromColumn": "movement_key",
+        "toTable": "Vehicle Movement",
+        "toColumn": "movement_key"
+      },
+      {
+        "name": "d14c3793-9a25-460e-87cb-190a7610c57f",
+        "fromTable": "Casualties",
+        "fromColumn": "casualty_severity_key",
+        "toTable": "Casualty Severity",
+        "toColumn": "severity_key"
+      },
+      {
+        "name": "36829417-e91d-4b5c-831c-ec67fa80cb71",
+        "fromTable": "Casualties",
+        "fromColumn": "deprivation_key",
+        "toTable": "Casualty Deprivation",
+        "toColumn": "deprivation_key"
+      },
+      {
+        "name": "d3394b7b-a066-4936-934c-47b932dc4c4a",
+        "fromTable": "Casualties",
+        "fromColumn": "collision_index",
+        "toTable": "Collisions",
+        "toColumn": "collision_index"
+      },
+      {
+        "name": "506770a9-9c8e-405f-93c8-ad44a1e64f2c",
+        "fromTable": "Vehicles",
+        "fromColumn": "collision_index",
+        "toTable": "Collisions",
+        "toColumn": "collision_index"
+      },
+      {
+        "name": "2a8e79c7-afa2-4785-9b2b-89b0132e6c65",
+        "fromTable": "Casualties",
+        "fromColumn": "enhanced_severity_key",
+        "toTable": "Casualty Enhanced Severity",
+        "toColumn": "enhanced_severity_key"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "ClientCompatibilityLevel",
+        "value": "400"
+      }
+    ]
+  },
+  "id": "SemanticModel"
+}
