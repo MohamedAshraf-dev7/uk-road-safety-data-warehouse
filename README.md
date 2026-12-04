@@ -2,7 +2,8 @@
 
 An end-to-end business intelligence project on **2.1 million police-reported road collision records** for Great Britain: a SQL Server data warehouse loaded with **SSIS**, a **SSAS Tabular** semantic model, and a four-page **Power BI** dashboard.
 
-![Overview dashboard](powerbi/screenshots/overview.png)
+![Overview dashboard](<img width="1013" height="810" alt="Screenshot 2026-12-02 164951" src="https://github.com/user-attachments/assets/58b55e69-c6ef-4c32-a38f-cdd08ac9efd3" />
+)
 
 ## Contents
 
