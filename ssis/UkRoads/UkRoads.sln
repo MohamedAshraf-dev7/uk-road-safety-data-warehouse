@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "UkRoads", "UkRoads.dtproj", "{EA2D47DE-FE0D-4CF5-B166-B93F2967BF81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA2D47DE-FE0D-4CF5-B166-B93F2967BF81}.Development|Default.ActiveCfg = Development
+		{EA2D47DE-FE0D-4CF5-B166-B93F2967BF81}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4EDFA8BE-3105-479D-AEB7-49DFFABB0BD3}
+	EndGlobalSection
+EndGlobal

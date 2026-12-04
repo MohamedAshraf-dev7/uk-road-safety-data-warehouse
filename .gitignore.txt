@@ -1,0 +1,11 @@
+# Visual Studio / SSIS / SSAS
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.dtproj.user
+*.bak
+# Data
+data/*.csv
+data/*.zip

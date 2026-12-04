@@ -1,0 +1,1743 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/28/2026 7:04:13 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="MOHAMED-ASHRAF"
+  DTS:CreatorName="MOHAMED-ASHRAF\user"
+  DTS:DTSID="{FB81133F-FD85-437A-BB77-FA169C667291}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package2"
+  DTS:PackageType="5"
+  DTS:VersionBuild="6"
+  DTS:VersionGUID="{5401706E-D224-4771-BD5E-A5A7B8CDBB5C}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{64FA136A-B38D-4133-ABD9-4CFF184CF4D3}"
+      DTS:ObjectName="MOHAMED-ASHRAF.UkRoadsDB 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=MOHAMED-ASHRAF;Initial Catalog=UkRoadsDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package2-{64FA136A-B38D-4133-ABD9-4CFF184CF4D3}MOHAMED-ASHRAF.UkRoadsDB 1;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Load stg"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{E46C1F38-79DF-4636-812A-C9E990680A75}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Load stg"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Load stg\Convert Columns data type"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Convert Columns data type"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[collision_index]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="collision_index"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_index]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[collision_year]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="collision_year"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_year]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[vehicle_reference]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_reference"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[vehicle_reference]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[casualty_reference]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_reference"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_reference]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[casualty_class]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_class"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_class]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[sex_of_casualty]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="sex_of_casualty"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[sex_of_casualty]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[age_band_of_casualty]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_band_of_casualty"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_band_of_casualty]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[casualty_severity]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_severity"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_severity]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[pedestrian_location]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="pedestrian_location"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_location]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[pedestrian_movement]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="pedestrian_movement"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_movement]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[car_passenger]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="car_passenger"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[car_passenger]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[casualty_type]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_type"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_type]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input].Columns[enhanced_casualty_severity]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="enhanced_casualty_severity"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[enhanced_casualty_severity]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of collision_index]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="13"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of collision_index]"
+                      name="Copy of collision_index"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_index]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of collision_year]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of collision_year]"
+                      name="Copy of collision_year"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_year]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of vehicle_reference]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of vehicle_reference]"
+                      name="Copy of vehicle_reference"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[vehicle_reference]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_reference]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_reference]"
+                      name="Copy of casualty_reference"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_reference]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_class]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_class]"
+                      name="Copy of casualty_class"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_class]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of sex_of_casualty]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of sex_of_casualty]"
+                      name="Copy of sex_of_casualty"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[sex_of_casualty]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of age_band_of_casualty]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of age_band_of_casualty]"
+                      name="Copy of age_band_of_casualty"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_band_of_casualty]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_severity]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_severity]"
+                      name="Copy of casualty_severity"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_severity]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of pedestrian_location]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of pedestrian_location]"
+                      name="Copy of pedestrian_location"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_location]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of pedestrian_movement]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of pedestrian_movement]"
+                      name="Copy of pedestrian_movement"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_movement]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of car_passenger]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of car_passenger]"
+                      name="Copy of car_passenger"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[car_passenger]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_type]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_type]"
+                      name="Copy of casualty_type"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_type]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of enhanced_casualty_severity]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of enhanced_casualty_severity]"
+                      name="Copy of enhanced_casualty_severity"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[enhanced_casualty_severity]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg\ods casualty"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="ods casualty"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[ods].[road_casualty]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg\ods casualty.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_index]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[collision_index]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_index]"
+                      name="collision_index"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_year]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[collision_year]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_year]"
+                      name="collision_year"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_ref_no]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[collision_ref_no]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[collision_ref_no]"
+                      name="collision_ref_no"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[vehicle_reference]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[vehicle_reference]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[vehicle_reference]"
+                      name="vehicle_reference"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_reference]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_reference]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_reference]"
+                      name="casualty_reference"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_class]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_class]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_class]"
+                      name="casualty_class"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[sex_of_casualty]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[sex_of_casualty]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[sex_of_casualty]"
+                      name="sex_of_casualty"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_of_casualty]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[age_of_casualty]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_of_casualty]"
+                      name="age_of_casualty"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_band_of_casualty]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[age_band_of_casualty]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_band_of_casualty]"
+                      name="age_band_of_casualty"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_severity]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_severity]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_severity]"
+                      name="casualty_severity"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_location]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[pedestrian_location]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_location]"
+                      name="pedestrian_location"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_movement]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[pedestrian_movement]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_movement]"
+                      name="pedestrian_movement"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[car_passenger]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[car_passenger]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[car_passenger]"
+                      name="car_passenger"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[bus_or_coach_passenger]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[bus_or_coach_passenger]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[bus_or_coach_passenger]"
+                      name="bus_or_coach_passenger"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_road_maintenance_worker]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[pedestrian_road_maintenance_worker]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[pedestrian_road_maintenance_worker]"
+                      name="pedestrian_road_maintenance_worker"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_type]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_type]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_type]"
+                      name="casualty_type"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_imd_decile]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_imd_decile]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_imd_decile]"
+                      name="casualty_imd_decile"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[lsoa_of_casualty]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[lsoa_of_casualty]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[lsoa_of_casualty]"
+                      name="lsoa_of_casualty"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[enhanced_casualty_severity]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[enhanced_casualty_severity]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[enhanced_casualty_severity]"
+                      name="enhanced_casualty_severity"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_injury_based]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_injury_based]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_injury_based]"
+                      name="casualty_injury_based"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_serious]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_adjusted_serious]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_serious]"
+                      name="casualty_adjusted_serious"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_slight]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_adjusted_slight]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_slight]"
+                      name="casualty_adjusted_slight"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_distance_banding]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_distance_banding]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_distance_banding]"
+                      name="casualty_distance_banding"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[escooter_flag]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[escooter_flag]"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[escooter_flag]"
+                      name="escooter_flag"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[collision_index]"
+                      dataType="wstr"
+                      length="100"
+                      name="collision_index" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[collision_year]"
+                      dataType="wstr"
+                      length="100"
+                      name="collision_year" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[collision_ref_no]"
+                      dataType="wstr"
+                      length="100"
+                      name="collision_ref_no" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[vehicle_reference]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_reference" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_reference]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_reference" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_class]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_class" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[sex_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      name="sex_of_casualty" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[age_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      name="age_of_casualty" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[age_band_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      name="age_band_of_casualty" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_severity]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_severity" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[pedestrian_location]"
+                      dataType="wstr"
+                      length="100"
+                      name="pedestrian_location" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[pedestrian_movement]"
+                      dataType="wstr"
+                      length="100"
+                      name="pedestrian_movement" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[car_passenger]"
+                      dataType="wstr"
+                      length="100"
+                      name="car_passenger" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[bus_or_coach_passenger]"
+                      dataType="wstr"
+                      length="100"
+                      name="bus_or_coach_passenger" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[pedestrian_road_maintenance_worker]"
+                      dataType="wstr"
+                      length="100"
+                      name="pedestrian_road_maintenance_worker" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_type]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_imd_decile]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_imd_decile" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[lsoa_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      name="lsoa_of_casualty" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[enhanced_casualty_severity]"
+                      dataType="wstr"
+                      length="100"
+                      name="enhanced_casualty_severity" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_injury_based]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_injury_based" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_adjusted_serious]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_adjusted_serious" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_adjusted_slight]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_adjusted_slight" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[casualty_distance_banding]"
+                      dataType="wstr"
+                      length="100"
+                      name="casualty_distance_banding" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].ExternalColumns[escooter_flag]"
+                      dataType="wstr"
+                      length="100"
+                      name="escooter_flag" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[collision_index]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[collision_index]"
+                      name="collision_index" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[collision_year]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[collision_year]"
+                      name="collision_year" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[collision_ref_no]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[collision_ref_no]"
+                      name="collision_ref_no" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[vehicle_reference]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[vehicle_reference]"
+                      name="vehicle_reference" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_reference]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_reference]"
+                      name="casualty_reference" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_class]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_class]"
+                      name="casualty_class" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[sex_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[sex_of_casualty]"
+                      name="sex_of_casualty" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[age_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[age_of_casualty]"
+                      name="age_of_casualty" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[age_band_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[age_band_of_casualty]"
+                      name="age_band_of_casualty" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_severity]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_severity]"
+                      name="casualty_severity" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[pedestrian_location]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[pedestrian_location]"
+                      name="pedestrian_location" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[pedestrian_movement]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[pedestrian_movement]"
+                      name="pedestrian_movement" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[car_passenger]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[car_passenger]"
+                      name="car_passenger" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[bus_or_coach_passenger]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[bus_or_coach_passenger]"
+                      name="bus_or_coach_passenger" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[pedestrian_road_maintenance_worker]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[pedestrian_road_maintenance_worker]"
+                      name="pedestrian_road_maintenance_worker" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_type]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_type]"
+                      name="casualty_type" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_imd_decile]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_imd_decile]"
+                      name="casualty_imd_decile" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[lsoa_of_casualty]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[lsoa_of_casualty]"
+                      name="lsoa_of_casualty" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[enhanced_casualty_severity]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[enhanced_casualty_severity]"
+                      name="enhanced_casualty_severity" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_injury_based]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_injury_based]"
+                      name="casualty_injury_based" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_adjusted_serious]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_adjusted_serious]"
+                      name="casualty_adjusted_serious" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_adjusted_slight]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_adjusted_slight]"
+                      name="casualty_adjusted_slight" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_distance_banding]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[casualty_distance_banding]"
+                      name="casualty_distance_banding" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[escooter_flag]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[escooter_flag]"
+                      name="escooter_flag" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg\stg casualty"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="stg casualty"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[stg].[casualty]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg\stg casualty.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[age_of_casualty]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_of_casualty"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[age_of_casualty]"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_of_casualty]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[casualty_imd_decile]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_imd_decile"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_imd_decile]"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_imd_decile]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[casualty_injury_based]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_injury_based"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_injury_based]"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_injury_based]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[casualty_adjusted_serious]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_adjusted_serious"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_adjusted_serious]"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_serious]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[casualty_adjusted_slight]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_adjusted_slight"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_adjusted_slight]"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_slight]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[escooter_flag]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="escooter_flag"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[escooter_flag]"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[escooter_flag]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of collision_index]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="13"
+                      cachedName="Copy of collision_index"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[collision_index]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of collision_index]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of collision_year]"
+                      cachedDataType="i2"
+                      cachedName="Copy of collision_year"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[collision_year]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of collision_year]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_reference]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_reference"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_reference]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of vehicle_reference]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of casualty_reference]"
+                      cachedDataType="i2"
+                      cachedName="Copy of casualty_reference"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_reference]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_reference]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of casualty_class]"
+                      cachedDataType="i2"
+                      cachedName="Copy of casualty_class"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_class]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_class]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of sex_of_casualty]"
+                      cachedDataType="i2"
+                      cachedName="Copy of sex_of_casualty"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[sex_of_casualty]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of sex_of_casualty]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of age_band_of_casualty]"
+                      cachedDataType="i2"
+                      cachedName="Copy of age_band_of_casualty"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[age_band_of_casualty]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of age_band_of_casualty]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of casualty_severity]"
+                      cachedDataType="i2"
+                      cachedName="Copy of casualty_severity"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_severity]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_severity]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of pedestrian_location]"
+                      cachedDataType="i2"
+                      cachedName="Copy of pedestrian_location"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[pedestrian_location]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of pedestrian_location]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of pedestrian_movement]"
+                      cachedDataType="i2"
+                      cachedName="Copy of pedestrian_movement"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[pedestrian_movement]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of pedestrian_movement]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of car_passenger]"
+                      cachedDataType="i2"
+                      cachedName="Copy of car_passenger"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[car_passenger]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of car_passenger]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of casualty_type]"
+                      cachedDataType="i2"
+                      cachedName="Copy of casualty_type"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_type]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of casualty_type]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].Columns[Copy of enhanced_casualty_severity]"
+                      cachedDataType="i2"
+                      cachedName="Copy of enhanced_casualty_severity"
+                      externalMetadataColumnId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[enhanced_casualty_severity]"
+                      lineageId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output].Columns[Copy of enhanced_casualty_severity]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[collision_index]"
+                      codePage="1252"
+                      dataType="str"
+                      length="13"
+                      name="collision_index" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[collision_year]"
+                      dataType="i2"
+                      name="collision_year" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_reference]"
+                      dataType="i2"
+                      name="vehicle_reference" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_reference]"
+                      dataType="i2"
+                      name="casualty_reference" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_class]"
+                      dataType="i2"
+                      name="casualty_class" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[sex_of_casualty]"
+                      dataType="i2"
+                      name="sex_of_casualty" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[age_of_casualty]"
+                      dataType="i2"
+                      name="age_of_casualty" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[age_band_of_casualty]"
+                      dataType="i2"
+                      name="age_band_of_casualty" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_severity]"
+                      dataType="i2"
+                      name="casualty_severity" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[pedestrian_location]"
+                      dataType="i2"
+                      name="pedestrian_location" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[pedestrian_movement]"
+                      dataType="i2"
+                      name="pedestrian_movement" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[car_passenger]"
+                      dataType="i2"
+                      name="car_passenger" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_type]"
+                      dataType="i2"
+                      name="casualty_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_imd_decile]"
+                      dataType="i2"
+                      name="casualty_imd_decile" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[enhanced_casualty_severity]"
+                      dataType="i2"
+                      name="enhanced_casualty_severity" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_injury_based]"
+                      dataType="bool"
+                      name="casualty_injury_based" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_adjusted_serious]"
+                      dataType="numeric"
+                      name="casualty_adjusted_serious"
+                      precision="9"
+                      scale="5" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[casualty_adjusted_slight]"
+                      dataType="numeric"
+                      name="casualty_adjusted_slight"
+                      precision="9"
+                      scale="5" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input].ExternalColumns[escooter_flag]"
+                      dataType="bool"
+                      name="escooter_flag" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg\stg casualty.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\stg casualty.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\stg casualty.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\stg casualty.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\stg casualty.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg\Trim and Fill Blanks"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Trim and Fill Blanks"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[age_of_casualty]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_of_casualty"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_of_casualty]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_of_casualty]} == "-1" ? NULL(DT_I2) : (DT_I2)#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[age_of_casualty]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">age_of_casualty == "-1" ? NULL(DT_I2) : (DT_I2)age_of_casualty</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[casualty_imd_decile]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_imd_decile"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_imd_decile]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_imd_decile]} == "-1" ? NULL(DT_I2) : (DT_I2)#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_imd_decile]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">casualty_imd_decile == "-1" ? NULL(DT_I2) : (DT_I2)casualty_imd_decile</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[casualty_injury_based]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_injury_based"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_injury_based]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_injury_based]} == "1" ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">casualty_injury_based == "1" ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[casualty_adjusted_serious]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_adjusted_serious"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_serious]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_NUMERIC,9,5)#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_serious]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_NUMERIC,9,5)casualty_adjusted_serious</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[casualty_adjusted_slight]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="casualty_adjusted_slight"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_slight]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_NUMERIC,9,5)#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[casualty_adjusted_slight]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_NUMERIC,9,5)casualty_adjusted_slight</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[escooter_flag]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="escooter_flag"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[escooter_flag]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods casualty.Outputs[OLE DB Source Output].Columns[escooter_flag]} == "1" ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">escooter_flag == "1" ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Load stg.Paths[Data Conversion Output]"
+              endId="Package\Load stg\stg casualty.Inputs[OLE DB Destination Input]"
+              name="Data Conversion Output"
+              startId="Package\Load stg\Convert Columns data type.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\Load stg.Paths[Derived Column Output]"
+              endId="Package\Load stg\Convert Columns data type.Inputs[Data Conversion Input]"
+              name="Derived Column Output"
+              startId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\Load stg.Paths[OLE DB Source Output]"
+              endId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]"
+              name="OLE DB Source Output"
+              startId="Package\Load stg\ods casualty.Outputs[OLE DB Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Truncate stg casualty"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{149464E6-6EC9-4AEF-8B3F-28374E48F1C4}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Truncate stg casualty"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{64FA136A-B38D-4133-ABD9-4CFF184CF4D3}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE stg.casualty;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{17035487-570A-481A-9734-3081C5AF6DA4}"
+      DTS:From="Package\Truncate stg casualty"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Load stg" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="118.4,41.6"
+          Id="Package\Load stg"
+          TopLeft="200.714286141554,153.705882218212" />
+        <NodeLayout
+          Size="179.2,41.6"
+          Id="Package\Truncate stg casualty"
+          TopLeft="165.000000351242,51.99999995442" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="257.257143246398,93.59999995442">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60.1058822637921"
+              Start="0,0"
+              End="0,52.6058822637921">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.6058822637921" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Load stg">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\Load stg\Trim and Fill Blanks"
+          TopLeft="100.714285800956,121.941176416295" />
+        <NodeLayout
+          Size="136,41.6"
+          Id="Package\Load stg\ods casualty"
+          TopLeft="112.142857253856,27.1176470876462" />
+        <NodeLayout
+          Size="206.4,41.6"
+          Id="Package\Load stg\Convert Columns data type"
+          TopLeft="80.7142857583809,203.764705756337" />
+        <NodeLayout
+          Size="134.4,41.6"
+          Id="Package\Load stg\stg casualty"
+          TopLeft="122.142857275142,297.058823321621" />
+        <EdgeLayout
+          Id="Package\Load stg.Paths[OLE DB Source Output]"
+          TopLeft="183.028571527406,68.7176470876462">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,53.2235293286486"
+              Start="0,0"
+              End="0,45.7235293286486">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,45.7235293286486" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load stg.Paths[Derived Column Output]"
+          TopLeft="184.914285779668,163.541176416295">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,40.2235293400422"
+              Start="0,0"
+              End="0,32.7235293400422">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,32.7235293400422" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load stg.Paths[Data Conversion Output]"
+          TopLeft="186.628571516761,245.364705756337">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,51.6941175652842"
+              Start="0,0"
+              End="0,44.1941175652842">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,44.1941175652842" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Load stg\ods casualty">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Load stg\stg casualty">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

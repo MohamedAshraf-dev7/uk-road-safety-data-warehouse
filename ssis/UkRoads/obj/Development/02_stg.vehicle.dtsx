@@ -1,0 +1,2065 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/28/2026 7:04:11 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="MOHAMED-ASHRAF"
+  DTS:CreatorName="MOHAMED-ASHRAF\user"
+  DTS:DTSID="{709F0FCB-583D-42AA-B9D7-7F57EA2F757D}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package1"
+  DTS:PackageType="5"
+  DTS:VersionBuild="2"
+  DTS:VersionGUID="{217BBAB5-8ABD-4FB2-AFBA-D12E4F1AB6F2}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{EA00AC69-3FB5-430E-8381-ECAAAB0DBAD5}"
+      DTS:ObjectName="MOHAMED-ASHRAF.UkRoadsDB 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=MOHAMED-ASHRAF;Initial Catalog=UkRoadsDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package1-{EA00AC69-3FB5-430E-8381-ECAAAB0DBAD5}MOHAMED-ASHRAF.UkRoadsDB 1;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Load stg"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{4E400D07-3819-4DD4-A7F1-C8F6D83D8E4A}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Load stg"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Load stg\Convert columns Data Types"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Convert columns Data Types"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[collision_index]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="collision_index"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_index]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[collision_year]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="collision_year"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_year]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[vehicle_reference]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_reference"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_reference]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[vehicle_type]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_type"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_type]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[vehicle_manoeuvre]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_manoeuvre"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_manoeuvre]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[vehicle_direction_from]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_direction_from"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_from]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[vehicle_direction_to]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_direction_to"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_to]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[vehicle_location_restricted_lane]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_location_restricted_lane"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_location_restricted_lane]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[junction_location]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="junction_location"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[junction_location]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[skidding_and_overturning]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="skidding_and_overturning"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[skidding_and_overturning]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[hit_object_in_carriageway]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="hit_object_in_carriageway"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_in_carriageway]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[vehicle_leaving_carriageway]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="vehicle_leaving_carriageway"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_leaving_carriageway]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[hit_object_off_carriageway]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="hit_object_off_carriageway"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_off_carriageway]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[first_point_of_impact]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="first_point_of_impact"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[first_point_of_impact]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[journey_purpose_of_driver]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="journey_purpose_of_driver"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[journey_purpose_of_driver]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[sex_of_driver]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="sex_of_driver"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[sex_of_driver]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[age_band_of_driver]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_band_of_driver"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_band_of_driver]" />
+                    <inputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input].Columns[propulsion_code]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="propulsion_code"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[propulsion_code]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of collision_index]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="13"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of collision_index]"
+                      name="Copy of collision_index"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_index]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of collision_year]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of collision_year]"
+                      name="Copy of collision_year"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_year]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_reference]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_reference]"
+                      name="Copy of vehicle_reference"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_reference]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_type]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_type]"
+                      name="Copy of vehicle_type"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_type]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_manoeuvre]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_manoeuvre]"
+                      name="Copy of vehicle_manoeuvre"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_manoeuvre]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_direction_from]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_direction_from]"
+                      name="Copy of vehicle_direction_from"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_from]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_direction_to]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_direction_to]"
+                      name="Copy of vehicle_direction_to"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_to]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_location_restricted_lane]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_location_restricted_lane]"
+                      name="Copy of vehicle_location_restricted_lane"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_location_restricted_lane]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of junction_location]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of junction_location]"
+                      name="Copy of junction_location"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[junction_location]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of skidding_and_overturning]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of skidding_and_overturning]"
+                      name="Copy of skidding_and_overturning"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[skidding_and_overturning]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of hit_object_in_carriageway]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of hit_object_in_carriageway]"
+                      name="Copy of hit_object_in_carriageway"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_in_carriageway]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_leaving_carriageway]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_leaving_carriageway]"
+                      name="Copy of vehicle_leaving_carriageway"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_leaving_carriageway]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of hit_object_off_carriageway]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of hit_object_off_carriageway]"
+                      name="Copy of hit_object_off_carriageway"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_off_carriageway]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of first_point_of_impact]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of first_point_of_impact]"
+                      name="Copy of first_point_of_impact"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[first_point_of_impact]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of journey_purpose_of_driver]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of journey_purpose_of_driver]"
+                      name="Copy of journey_purpose_of_driver"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[journey_purpose_of_driver]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of sex_of_driver]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of sex_of_driver]"
+                      name="Copy of sex_of_driver"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[sex_of_driver]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of age_band_of_driver]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of age_band_of_driver]"
+                      name="Copy of age_band_of_driver"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_band_of_driver]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of propulsion_code]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of propulsion_code]"
+                      name="Copy of propulsion_code"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[propulsion_code]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg\ods vehicle"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="ods vehicle"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[ods].[road_vehicle]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg\ods vehicle.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_index]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[collision_index]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_index]"
+                      name="collision_index"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_year]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[collision_year]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_year]"
+                      name="collision_year"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_ref_no]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[collision_ref_no]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[collision_ref_no]"
+                      name="collision_ref_no"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_reference]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_reference]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_reference]"
+                      name="vehicle_reference"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_type]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_type]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_type]"
+                      name="vehicle_type"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[towing_and_articulation]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[towing_and_articulation]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[towing_and_articulation]"
+                      name="towing_and_articulation"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_manoeuvre_historic]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_manoeuvre_historic]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_manoeuvre_historic]"
+                      name="vehicle_manoeuvre_historic"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_manoeuvre]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_manoeuvre]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_manoeuvre]"
+                      name="vehicle_manoeuvre"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_from]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_direction_from]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_from]"
+                      name="vehicle_direction_from"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_to]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_direction_to]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_direction_to]"
+                      name="vehicle_direction_to"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_location_restricted_lane_historic]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_location_restricted_lane_historic]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_location_restricted_lane_historic]"
+                      name="vehicle_location_restricted_lane_historic"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_location_restricted_lane]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_location_restricted_lane]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_location_restricted_lane]"
+                      name="vehicle_location_restricted_lane"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[junction_location]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[junction_location]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[junction_location]"
+                      name="junction_location"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[skidding_and_overturning]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[skidding_and_overturning]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[skidding_and_overturning]"
+                      name="skidding_and_overturning"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_in_carriageway]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[hit_object_in_carriageway]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_in_carriageway]"
+                      name="hit_object_in_carriageway"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_leaving_carriageway]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_leaving_carriageway]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_leaving_carriageway]"
+                      name="vehicle_leaving_carriageway"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_off_carriageway]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[hit_object_off_carriageway]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[hit_object_off_carriageway]"
+                      name="hit_object_off_carriageway"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[first_point_of_impact]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[first_point_of_impact]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[first_point_of_impact]"
+                      name="first_point_of_impact"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_left_hand_drive]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_left_hand_drive]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[vehicle_left_hand_drive]"
+                      name="vehicle_left_hand_drive"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[journey_purpose_of_driver_historic]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[journey_purpose_of_driver_historic]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[journey_purpose_of_driver_historic]"
+                      name="journey_purpose_of_driver_historic"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[journey_purpose_of_driver]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[journey_purpose_of_driver]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[journey_purpose_of_driver]"
+                      name="journey_purpose_of_driver"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[sex_of_driver]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[sex_of_driver]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[sex_of_driver]"
+                      name="sex_of_driver"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_driver]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[age_of_driver]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_driver]"
+                      name="age_of_driver"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_band_of_driver]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[age_band_of_driver]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_band_of_driver]"
+                      name="age_band_of_driver"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[engine_capacity_cc]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[engine_capacity_cc]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[engine_capacity_cc]"
+                      name="engine_capacity_cc"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[propulsion_code]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[propulsion_code]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[propulsion_code]"
+                      name="propulsion_code"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_vehicle]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[age_of_vehicle]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_vehicle]"
+                      name="age_of_vehicle"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[generic_make_model]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[generic_make_model]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[generic_make_model]"
+                      name="generic_make_model"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_imd_decile]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[driver_imd_decile]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_imd_decile]"
+                      name="driver_imd_decile"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[lsoa_of_driver]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[lsoa_of_driver]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[lsoa_of_driver]"
+                      name="lsoa_of_driver"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[escooter_flag]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[escooter_flag]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[escooter_flag]"
+                      name="escooter_flag"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_distance_banding]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[driver_distance_banding]"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_distance_banding]"
+                      name="driver_distance_banding"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[collision_index]"
+                      dataType="wstr"
+                      length="100"
+                      name="collision_index" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[collision_year]"
+                      dataType="wstr"
+                      length="100"
+                      name="collision_year" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[collision_ref_no]"
+                      dataType="wstr"
+                      length="100"
+                      name="collision_ref_no" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_reference]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_reference" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_type]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[towing_and_articulation]"
+                      dataType="wstr"
+                      length="100"
+                      name="towing_and_articulation" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_manoeuvre_historic]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_manoeuvre_historic" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_manoeuvre]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_manoeuvre" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_direction_from]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_direction_from" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_direction_to]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_direction_to" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_location_restricted_lane_historic]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_location_restricted_lane_historic" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_location_restricted_lane]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_location_restricted_lane" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[junction_location]"
+                      dataType="wstr"
+                      length="100"
+                      name="junction_location" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[skidding_and_overturning]"
+                      dataType="wstr"
+                      length="100"
+                      name="skidding_and_overturning" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[hit_object_in_carriageway]"
+                      dataType="wstr"
+                      length="100"
+                      name="hit_object_in_carriageway" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_leaving_carriageway]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_leaving_carriageway" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[hit_object_off_carriageway]"
+                      dataType="wstr"
+                      length="100"
+                      name="hit_object_off_carriageway" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[first_point_of_impact]"
+                      dataType="wstr"
+                      length="100"
+                      name="first_point_of_impact" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[vehicle_left_hand_drive]"
+                      dataType="wstr"
+                      length="100"
+                      name="vehicle_left_hand_drive" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[journey_purpose_of_driver_historic]"
+                      dataType="wstr"
+                      length="100"
+                      name="journey_purpose_of_driver_historic" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[journey_purpose_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      name="journey_purpose_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[sex_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      name="sex_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[age_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      name="age_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[age_band_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      name="age_band_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[engine_capacity_cc]"
+                      dataType="wstr"
+                      length="100"
+                      name="engine_capacity_cc" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[propulsion_code]"
+                      dataType="wstr"
+                      length="100"
+                      name="propulsion_code" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[age_of_vehicle]"
+                      dataType="wstr"
+                      length="100"
+                      name="age_of_vehicle" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[generic_make_model]"
+                      dataType="wstr"
+                      length="100"
+                      name="generic_make_model" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[driver_imd_decile]"
+                      dataType="wstr"
+                      length="100"
+                      name="driver_imd_decile" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[lsoa_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      name="lsoa_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[escooter_flag]"
+                      dataType="wstr"
+                      length="100"
+                      name="escooter_flag" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].ExternalColumns[driver_distance_banding]"
+                      dataType="wstr"
+                      length="100"
+                      name="driver_distance_banding" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[collision_index]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[collision_index]"
+                      name="collision_index" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[collision_year]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[collision_year]"
+                      name="collision_year" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[collision_ref_no]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[collision_ref_no]"
+                      name="collision_ref_no" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_reference]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_reference]"
+                      name="vehicle_reference" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_type]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_type]"
+                      name="vehicle_type" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[towing_and_articulation]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[towing_and_articulation]"
+                      name="towing_and_articulation" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_manoeuvre_historic]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_manoeuvre_historic]"
+                      name="vehicle_manoeuvre_historic" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_manoeuvre]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_manoeuvre]"
+                      name="vehicle_manoeuvre" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_direction_from]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_direction_from]"
+                      name="vehicle_direction_from" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_direction_to]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_direction_to]"
+                      name="vehicle_direction_to" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_location_restricted_lane_historic]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_location_restricted_lane_historic]"
+                      name="vehicle_location_restricted_lane_historic" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_location_restricted_lane]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_location_restricted_lane]"
+                      name="vehicle_location_restricted_lane" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[junction_location]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[junction_location]"
+                      name="junction_location" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[skidding_and_overturning]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[skidding_and_overturning]"
+                      name="skidding_and_overturning" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[hit_object_in_carriageway]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[hit_object_in_carriageway]"
+                      name="hit_object_in_carriageway" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_leaving_carriageway]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_leaving_carriageway]"
+                      name="vehicle_leaving_carriageway" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[hit_object_off_carriageway]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[hit_object_off_carriageway]"
+                      name="hit_object_off_carriageway" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[first_point_of_impact]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[first_point_of_impact]"
+                      name="first_point_of_impact" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_left_hand_drive]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[vehicle_left_hand_drive]"
+                      name="vehicle_left_hand_drive" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[journey_purpose_of_driver_historic]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[journey_purpose_of_driver_historic]"
+                      name="journey_purpose_of_driver_historic" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[journey_purpose_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[journey_purpose_of_driver]"
+                      name="journey_purpose_of_driver" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[sex_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[sex_of_driver]"
+                      name="sex_of_driver" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[age_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[age_of_driver]"
+                      name="age_of_driver" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[age_band_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[age_band_of_driver]"
+                      name="age_band_of_driver" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[engine_capacity_cc]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[engine_capacity_cc]"
+                      name="engine_capacity_cc" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[propulsion_code]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[propulsion_code]"
+                      name="propulsion_code" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[age_of_vehicle]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[age_of_vehicle]"
+                      name="age_of_vehicle" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[generic_make_model]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[generic_make_model]"
+                      name="generic_make_model" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[driver_imd_decile]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[driver_imd_decile]"
+                      name="driver_imd_decile" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[lsoa_of_driver]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[lsoa_of_driver]"
+                      name="lsoa_of_driver" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[escooter_flag]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[escooter_flag]"
+                      name="escooter_flag" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[driver_distance_banding]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[driver_distance_banding]"
+                      name="driver_distance_banding" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg\stg vehicle"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="stg vehicle"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[stg].[vehicle]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg\stg vehicle.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[age_of_driver]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_of_driver"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[age_of_driver]"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_driver]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[age_of_vehicle]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_of_vehicle"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[age_of_vehicle]"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_vehicle]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[generic_make_model]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="generic_make_model"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[generic_make_model]"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[generic_make_model]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[driver_imd_decile]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="driver_imd_decile"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[driver_imd_decile]"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_imd_decile]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[escooter_flag]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="escooter_flag"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[escooter_flag]"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[escooter_flag]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of collision_index]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="13"
+                      cachedName="Copy of collision_index"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[collision_index]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of collision_index]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of collision_year]"
+                      cachedDataType="i2"
+                      cachedName="Copy of collision_year"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[collision_year]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of collision_year]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_reference]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_reference"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_reference]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_reference]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_type]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_type"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_type]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_type]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_manoeuvre]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_manoeuvre"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_manoeuvre]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_manoeuvre]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_direction_from]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_direction_from"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_direction_from]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_direction_from]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_direction_to]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_direction_to"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_direction_to]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_direction_to]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_location_restricted_lane]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_location_restricted_lane"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_location_restricted_lane]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_location_restricted_lane]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of junction_location]"
+                      cachedDataType="i2"
+                      cachedName="Copy of junction_location"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[junction_location]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of junction_location]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of skidding_and_overturning]"
+                      cachedDataType="i2"
+                      cachedName="Copy of skidding_and_overturning"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[skidding_and_overturning]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of skidding_and_overturning]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of hit_object_in_carriageway]"
+                      cachedDataType="i2"
+                      cachedName="Copy of hit_object_in_carriageway"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[hit_object_in_carriageway]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of hit_object_in_carriageway]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of vehicle_leaving_carriageway]"
+                      cachedDataType="i2"
+                      cachedName="Copy of vehicle_leaving_carriageway"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_leaving_carriageway]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of vehicle_leaving_carriageway]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of hit_object_off_carriageway]"
+                      cachedDataType="i2"
+                      cachedName="Copy of hit_object_off_carriageway"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[hit_object_off_carriageway]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of hit_object_off_carriageway]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of first_point_of_impact]"
+                      cachedDataType="i2"
+                      cachedName="Copy of first_point_of_impact"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[first_point_of_impact]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of first_point_of_impact]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of journey_purpose_of_driver]"
+                      cachedDataType="i2"
+                      cachedName="Copy of journey_purpose_of_driver"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[journey_purpose_of_driver]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of journey_purpose_of_driver]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of sex_of_driver]"
+                      cachedDataType="i2"
+                      cachedName="Copy of sex_of_driver"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[sex_of_driver]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of sex_of_driver]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of age_band_of_driver]"
+                      cachedDataType="i2"
+                      cachedName="Copy of age_band_of_driver"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[age_band_of_driver]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of age_band_of_driver]" />
+                    <inputColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].Columns[Copy of propulsion_code]"
+                      cachedDataType="i2"
+                      cachedName="Copy of propulsion_code"
+                      externalMetadataColumnId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[propulsion_code]"
+                      lineageId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output].Columns[Copy of propulsion_code]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[collision_index]"
+                      codePage="1252"
+                      dataType="str"
+                      length="13"
+                      name="collision_index" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[collision_year]"
+                      dataType="i2"
+                      name="collision_year" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_reference]"
+                      dataType="i2"
+                      name="vehicle_reference" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_type]"
+                      dataType="i2"
+                      name="vehicle_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_manoeuvre]"
+                      dataType="i2"
+                      name="vehicle_manoeuvre" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_direction_from]"
+                      dataType="i2"
+                      name="vehicle_direction_from" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_direction_to]"
+                      dataType="i2"
+                      name="vehicle_direction_to" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_location_restricted_lane]"
+                      dataType="i2"
+                      name="vehicle_location_restricted_lane" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[junction_location]"
+                      dataType="i2"
+                      name="junction_location" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[skidding_and_overturning]"
+                      dataType="i2"
+                      name="skidding_and_overturning" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[hit_object_in_carriageway]"
+                      dataType="i2"
+                      name="hit_object_in_carriageway" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[vehicle_leaving_carriageway]"
+                      dataType="i2"
+                      name="vehicle_leaving_carriageway" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[hit_object_off_carriageway]"
+                      dataType="i2"
+                      name="hit_object_off_carriageway" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[first_point_of_impact]"
+                      dataType="i2"
+                      name="first_point_of_impact" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[journey_purpose_of_driver]"
+                      dataType="i2"
+                      name="journey_purpose_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[sex_of_driver]"
+                      dataType="i2"
+                      name="sex_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[age_of_driver]"
+                      dataType="i2"
+                      name="age_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[age_band_of_driver]"
+                      dataType="i2"
+                      name="age_band_of_driver" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[propulsion_code]"
+                      dataType="i2"
+                      name="propulsion_code" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[age_of_vehicle]"
+                      dataType="i2"
+                      name="age_of_vehicle" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[generic_make_model]"
+                      dataType="wstr"
+                      length="100"
+                      name="generic_make_model" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[driver_imd_decile]"
+                      dataType="i2"
+                      name="driver_imd_decile" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input].ExternalColumns[escooter_flag]"
+                      dataType="bool"
+                      name="escooter_flag" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg\stg vehicle.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\stg vehicle.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\stg vehicle.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\stg vehicle.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\stg vehicle.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg\Trim and Fill Blanks"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Trim and Fill Blanks"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[age_of_driver]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_of_driver"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_driver]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_driver]} == "-1" ? NULL(DT_I2) : (DT_I2)#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_driver]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">age_of_driver == "-1" ? NULL(DT_I2) : (DT_I2)age_of_driver</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[age_of_vehicle]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age_of_vehicle"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_vehicle]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_vehicle]} == "-1" ? NULL(DT_I2) : (DT_I2)#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[age_of_vehicle]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">age_of_vehicle == "-1" ? NULL(DT_I2) : (DT_I2)age_of_vehicle</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[generic_make_model]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="generic_make_model"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[generic_make_model]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[generic_make_model]})) == 0 || [TRIM](#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[generic_make_model]}) == "-1" ? NULL(DT_WSTR,100) : [TRIM](#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[generic_make_model]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(generic_make_model)) == 0 || TRIM(generic_make_model) == "-1" ? NULL(DT_WSTR,100) : TRIM(generic_make_model)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[driver_imd_decile]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="driver_imd_decile"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_imd_decile]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_imd_decile]} == "-1" ? NULL(DT_I2) : (DT_I2)#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[driver_imd_decile]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">driver_imd_decile == "-1" ? NULL(DT_I2) : (DT_I2)driver_imd_decile</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input].Columns[escooter_flag]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="escooter_flag"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[escooter_flag]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Load stg\ods vehicle.Outputs[OLE DB Source Output].Columns[escooter_flag]} == "1" ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">escooter_flag == "1" ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Load stg.Paths[Data Conversion Output]"
+              endId="Package\Load stg\stg vehicle.Inputs[OLE DB Destination Input]"
+              name="Data Conversion Output"
+              startId="Package\Load stg\Convert columns Data Types.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\Load stg.Paths[Derived Column Output]"
+              endId="Package\Load stg\Convert columns Data Types.Inputs[Data Conversion Input]"
+              name="Derived Column Output"
+              startId="Package\Load stg\Trim and Fill Blanks.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\Load stg.Paths[OLE DB Source Output]"
+              endId="Package\Load stg\Trim and Fill Blanks.Inputs[Derived Column Input]"
+              name="OLE DB Source Output"
+              startId="Package\Load stg\ods vehicle.Outputs[OLE DB Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Truncate stg vehicle"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{42E5A494-3836-494E-B5A5-C2E526462880}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Truncate stg vehicle"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{EA00AC69-3FB5-430E-8381-ECAAAB0DBAD5}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE stg.vehicle" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{E12B0A56-DF67-4A27-8351-71A2AB566CF9}"
+      DTS:From="Package\Truncate stg vehicle"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Load stg" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="118.4,41.6"
+          Id="Package\Load stg"
+          TopLeft="97.1428573496488,168.235293970182" />
+        <NodeLayout
+          Size="173.6,41.6"
+          Id="Package\Truncate stg vehicle"
+          TopLeft="47.1428572432119,59.6470587712464" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="133.942857243212,101.247058771246">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="22.4000001064369,66.9882351989358"
+              Start="0,0"
+              End="22.4000001064369,59.4882351989358">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.4941175994679" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,29.4941175994679"
+                    Point2="0,33.4941175994679"
+                    Point3="4,33.4941175994679" />
+                  <mssgle:LineSegment
+                    End="18.4000001064369,33.4941175994679" />
+                  <mssgle:CubicBezierSegment
+                    Point1="18.4000001064369,33.4941175994679"
+                    Point2="22.4000001064369,33.4941175994679"
+                    Point3="22.4000001064369,37.4941175994679" />
+                  <mssgle:LineSegment
+                    End="22.4000001064369,59.4882351989358" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Load stg">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="128,41.6"
+          Id="Package\Load stg\stg vehicle"
+          TopLeft="87.1428572006368,277.941176279553" />
+        <NodeLayout
+          Size="130.4,41.6"
+          Id="Package\Load stg\ods vehicle"
+          TopLeft="82.8571429058,30.1764706143768" />
+        <NodeLayout
+          Size="213.6,41.6"
+          Id="Package\Load stg\Convert columns Data Types"
+          TopLeft="39.2857142416196,198.41176458456" />
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\Load stg\Trim and Fill Blanks"
+          TopLeft="60,128.058823469755" />
+        <EdgeLayout
+          Id="Package\Load stg.Paths[OLE DB Source Output]"
+          TopLeft="146.6285714529,71.7764706143768">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,56.2823528553785"
+              Start="0,0"
+              End="0,48.7823528553785">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,48.7823528553785" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load stg.Paths[Derived Column Output]"
+          TopLeft="145.64285712081,169.658823469755">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,28.7529411148044"
+              Start="0,0"
+              End="0,21.2529411148044">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.2529411148044" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load stg.Paths[Data Conversion Output]"
+          TopLeft="148.614285721128,240.01176458456">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,37.9294116949937"
+              Start="0,0"
+              End="0,30.4294116949937">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,30.4294116949937" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Load stg\stg vehicle">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Load stg\ods vehicle">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
