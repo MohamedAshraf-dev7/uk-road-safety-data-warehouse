@@ -180,9 +180,4 @@ Profiling the raw files before modelling found:
 
 SQL Server (schemas, constraints, check queries) · ETL design and SSIS (Derived Column, Lookup, Aggregate, Conditional Split, error handling) · dimensional modelling (star schema, surrogate keys, Unknown members, role-playing dimensions) · data profiling and data quality · SSAS Tabular and DAX (relationships, calculated columns, measures, hierarchies) · Power BI (DirectQuery, page navigation, report design) · technical documentation.
 
-## Author
-
-**[Your name]**
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Email](mailto:your.email@example.com)
-
 *Data: Department for Transport, Road Safety Data (STATS19), Open Government Licence.*
