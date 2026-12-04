@@ -2,8 +2,6 @@
 
 An end-to-end business intelligence project on **2.1 million police-reported road collision records** for Great Britain: a SQL Server data warehouse loaded with **SSIS**, a **SSAS Tabular** semantic model, and a four-page **Power BI** dashboard.
 
-![Overview dashboard](<img width="1013" height="810" alt="image" src="https://github.com/user-attachments/assets/739d1ebe-b73a-4c92-bf21-166d174ffd89" />)
-
 
 ## Contents
 
@@ -145,12 +143,6 @@ Four pages with one shared layout: header, six KPI cards, a page navigator, slic
 | Casualty analysis | Age and sex, casualty class and type, deprivation, e-scooters |
 | Vehicle analysis | Vehicle types, driver age and sex, propulsion, manoeuvres, point of impact, journey purpose |
 
-| | |
-|---|---|
-| ![Collision analysis](<img width="1015" height="803" alt="image" src="https://github.com/user-attachments/assets/8828953f-575d-4bd1-a85a-59d001e7b550" />) 
-| ![Casualty analysis](<img width="782" height="798" alt="image" src="https://github.com/user-attachments/assets/eb6cb3b6-de00-4be4-bdc0-9050bf7eb629" />) |
-| ![Vehicle analysis](<img width="787" height="812" alt="image" src="https://github.com/user-attachments/assets/b529cf6f-647f-4e0a-879d-017c51635f53" />) 
-| ![Overview](<img width="1013" height="810" alt="image" src="https://github.com/user-attachments/assets/e719b6fa-b913-4cae-8eb1-ef626f4ac809" />) |
 
 Headline figures: **514K collisions, 653K casualties, 937K vehicles**, of which 8,033 casualties were fatal. 21.0% of casualties were fatal or serious, and 60.1% of collisions were recorded on an injury-based reporting system.
 
