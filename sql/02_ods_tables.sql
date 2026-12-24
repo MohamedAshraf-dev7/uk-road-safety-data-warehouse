@@ -1,5 +1,7 @@
 create database UkRoadsDB;
 go
+use UkRoadsDB;
+go
 create schema ods;
 go
 create schema stg;

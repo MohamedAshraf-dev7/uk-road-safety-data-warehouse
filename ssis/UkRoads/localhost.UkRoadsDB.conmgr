@@ -1,0 +1,10 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.UkRoadsDB"
+  DTS:DTSID="{33C22199-1EBB-47EA-A9CD-A464EFBF1E8A}"
+  DTS:CreationName="ADO">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=UkRoadsDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-UkRoads-{33C22199-1EBB-47EA-A9CD-A464EFBF1E8A}localhost.UkRoadsDB;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

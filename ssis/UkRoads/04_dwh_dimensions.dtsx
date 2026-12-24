@@ -3,8 +3,8 @@
   DTS:refId="Package"
   DTS:CreationDate="11/28/2026 8:52:16 AM"
   DTS:CreationName="Microsoft.Package"
-  DTS:CreatorComputerName="MOHAMED-ASHRAF"
-  DTS:CreatorName="MOHAMED-ASHRAF\user"
+  DTS:CreatorComputerName="localhost"
+  DTS:CreatorName="localhost\user"
   DTS:DTSID="{0B89A601-F2C0-428D-B506-F50B7CC94CB4}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
@@ -17,15 +17,15 @@
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
     <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+      DTS:refId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
       DTS:CreationName="OLEDB"
       DTS:DTSID="{7C514959-400A-4EAC-80B3-C9AC003679E0}"
-      DTS:ObjectName="MOHAMED-ASHRAF.UkRoadsDB 1">
+      DTS:ObjectName="localhost.UkRoadsDB 1">
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=MOHAMED-ASHRAF;Initial Catalog=UkRoadsDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package1-{7C514959-400A-4EAC-80B3-C9AC003679E0}MOHAMED-ASHRAF.UkRoadsDB 1;Auto Translate=False;" />
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=UkRoadsDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package1-{7C514959-400A-4EAC-80B3-C9AC003679E0}localhost.UkRoadsDB 1;Auto Translate=False;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
   </DTS:ConnectionManagers>
@@ -125,8 +125,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\age_band_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -285,8 +285,8 @@ where [refTable].[casualty_class_code] = ? and [refTable].[sex_of_casualty_code]
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\Already in dim casualty.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -538,8 +538,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\car_passenger_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -698,8 +698,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\casualty_class_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -858,8 +858,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\casualty_type_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -1554,8 +1554,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\dwh casualty.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -1836,8 +1836,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\pedestrian_location_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -1996,8 +1996,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\pedestrian_movement_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -2465,8 +2465,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\sex_of_casualty_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -2606,8 +2606,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_casualty\stg casualty.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -2937,8 +2937,8 @@ where [refTable].[light_conditions_code] = ? and [refTable].[weather_conditions_
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_conditions\Already in dim_condition.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -3126,8 +3126,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_conditions\carriageway_hazards_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -3633,8 +3633,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_conditions\dwh conditions.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -3839,8 +3839,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_conditions\light conditions name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -3999,8 +3999,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_conditions\road_surface_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -4325,8 +4325,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_conditions\stg collision.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -4504,8 +4504,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_conditions\weather_conditions_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -4821,8 +4821,8 @@ where [refTable].[full_date] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_date\Already in dim date.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -5303,8 +5303,8 @@ where [refTable].[full_date] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_date\dwh date.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -5544,8 +5544,8 @@ where [refTable].[full_date] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_date\stg collision.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -5709,8 +5709,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_driver\age of band.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -5869,8 +5869,8 @@ where [refTable].[sex_of_driver_code] = ? and [refTable].[age_band_code] = ?</pr
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_driver\Alreday in dim_driver.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -6247,8 +6247,8 @@ where [refTable].[sex_of_driver_code] = ? and [refTable].[age_band_code] = ?</pr
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_driver\dwh driver.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -6532,8 +6532,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_driver\sex of driver.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -6673,8 +6673,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_driver\stg vehicle.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -6871,8 +6871,8 @@ where [refTable].[junction_detail_code] = ? and [refTable].[junction_control_cod
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_junction\Already in dim_junction.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -7328,8 +7328,8 @@ where [refTable].[junction_detail_code] = ? and [refTable].[junction_control_cod
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_junction\dwh junction.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -7512,8 +7512,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_junction\junction control code.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -7672,8 +7672,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_junction\junction detail name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -7832,8 +7832,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_junction\pedestrian crossing code.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -8127,8 +8127,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_junction\stg collision.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -8506,8 +8506,8 @@ where [refTable].[police_force_code] = ? and [refTable].[local_authority_ons_cod
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_location\Already in dim_location.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -9034,8 +9034,8 @@ where [refTable].[police_force_code] = ? and [refTable].[local_authority_ons_cod
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_location\dwh location.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -9228,8 +9228,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_location\local-authority name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -9392,8 +9392,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_location\police-force name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -9558,8 +9558,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_location\rural name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -9701,8 +9701,8 @@ urban_or_rural_area from stg.collision</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_location\stg collision.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -9933,8 +9933,8 @@ where [refTable].[road_type_code] = ? and [refTable].[first_road_class_code] = ?
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_road\Already in dim_road.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -10514,8 +10514,8 @@ where [refTable].[road_type_code] = ? and [refTable].[first_road_class_code] = ?
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_road\dwh road.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -10744,8 +10744,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_road\first road class name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -10904,8 +10904,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_road\road type name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -11064,8 +11064,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_road\second road class name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -11421,8 +11421,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_road\stg collision.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -11618,8 +11618,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_road\trunk road name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -11935,8 +11935,8 @@ where [refTable].[time_key] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_time\Already in dim time.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -12295,8 +12295,8 @@ where [refTable].[time_key] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_time\dwh time.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -12438,8 +12438,8 @@ where [refTable].[time_key] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_time\stg collision.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -12608,8 +12608,8 @@ where [refTable].[vehicle_type_code] = ? and [refTable].[propulsion_code] = ? an
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle\Already in dim vehicle.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -13081,8 +13081,8 @@ where [refTable].[vehicle_type_code] = ? and [refTable].[propulsion_code] = ? an
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle\dwh vehicle.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -13275,8 +13275,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle\journey_purpose_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -13435,8 +13435,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle\propulsion_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -13761,8 +13761,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle\stg vehicle.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -13940,8 +13940,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle\vehicle_type_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -14160,8 +14160,8 @@ where [refTable].[first_point_of_impact_code] = ? and [refTable].[skidding_overt
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\Already in vehicle impact.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -14775,8 +14775,8 @@ where [refTable].[first_point_of_impact_code] = ? and [refTable].[skidding_overt
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\dwh vehicle impact.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -15003,8 +15003,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\first_point_of_impact.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -15163,8 +15163,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\hit_object_in_carriageway.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -15323,8 +15323,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\hit_object_off_carriageway.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -15699,8 +15699,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\skidding_and_overturning.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -15840,8 +15840,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\stg vehicle.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -16037,8 +16037,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_impact\vehicle_leaving_carriageway.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -16267,8 +16267,8 @@ where [refTable].[manoeuvre_code] = ? and [refTable].[direction_from_code] = ? a
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\Already in dim movement.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -16882,8 +16882,8 @@ where [refTable].[manoeuvre_code] = ? and [refTable].[direction_from_code] = ? a
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\dwh movement.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -17110,8 +17110,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\junction_location_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -17467,8 +17467,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\stg vehicle.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -17664,8 +17664,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\vehicle_direction_from_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -17824,8 +17824,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\vehicle_direction_to_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -17984,8 +17984,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\vehicle_location_restricted_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>
@@ -18144,8 +18144,8 @@ where [refTable].[code] = ?</property>
                   <connections>
                     <connection
                       refId="Package\Sequence Container\dim_vehicle_movement\vehicle_manoeuvre_name.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                      connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                       description="Connection manager used to access lookup data."
                       name="OleDbConnection" />
                   </connections>

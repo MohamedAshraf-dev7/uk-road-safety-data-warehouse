@@ -429,8 +429,8 @@ GO
 IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name = 'etl') EXEC('CREATE SCHEMA etl');
 GO
 
-DROP VIEW  IF EXISTS etl.vw_lookup_reject_summary;
-DROP TABLE IF EXISTS etl.lookup_reject;
+DROP VIEW  IF EXISTS etl.vw_lookup_error;
+DROP TABLE IF EXISTS etl.lookup_error;
 GO
 
 CREATE TABLE etl.lookup_error (
@@ -456,9 +456,9 @@ GO
 /* ----------------------------------------------------------
    Use (not run here)
    1. Clear the table at the start of each fact run (add to the "Truncate Fact Tables" task):
-          TRUNCATE TABLE etl.lookup_reject;
+          TRUNCATE TABLE etl.lookup_error;
    2. After a run, review:
-          SELECT * FROM etl.vw_lookup_reject_summary ORDER BY fact_rows DESC;
+          SELECT * FROM etl.vw_lookup_error ORDER BY fact_rows DESC;
       Expected after a clean full load: no rows.
    3. If values are listed, run the dimension package (new combinations are added by the
       "Already in dim_..." lookup), then run the facts again: the rows get their real keys.

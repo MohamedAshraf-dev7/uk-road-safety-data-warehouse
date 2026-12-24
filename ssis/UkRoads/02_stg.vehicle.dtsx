@@ -3,8 +3,8 @@
   DTS:refId="Package"
   DTS:CreationDate="11/28/2026 7:04:11 AM"
   DTS:CreationName="Microsoft.Package"
-  DTS:CreatorComputerName="MOHAMED-ASHRAF"
-  DTS:CreatorName="MOHAMED-ASHRAF\user"
+  DTS:CreatorComputerName="localhost"
+  DTS:CreatorName="localhost\user"
   DTS:DTSID="{709F0FCB-583D-42AA-B9D7-7F57EA2F757D}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
@@ -17,15 +17,15 @@
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
     <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+      DTS:refId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
       DTS:CreationName="OLEDB"
       DTS:DTSID="{EA00AC69-3FB5-430E-8381-ECAAAB0DBAD5}"
-      DTS:ObjectName="MOHAMED-ASHRAF.UkRoadsDB 1">
+      DTS:ObjectName="localhost.UkRoadsDB 1">
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=MOHAMED-ASHRAF;Initial Catalog=UkRoadsDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package1-{EA00AC69-3FB5-430E-8381-ECAAAB0DBAD5}MOHAMED-ASHRAF.UkRoadsDB 1;Auto Translate=False;" />
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=UkRoadsDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package1-{EA00AC69-3FB5-430E-8381-ECAAAB0DBAD5}localhost.UkRoadsDB 1;Auto Translate=False;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
   </DTS:ConnectionManagers>
@@ -616,8 +616,8 @@
               <connections>
                 <connection
                   refId="Package\Load stg\ods vehicle.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                  connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
               </connections>
@@ -1384,8 +1384,8 @@
               <connections>
                 <connection
                   refId="Package\Load stg\stg vehicle.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
-                  connectionManagerRefId="Package.ConnectionManagers[MOHAMED-ASHRAF.UkRoadsDB 1]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.UkRoadsDB 1]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
               </connections>

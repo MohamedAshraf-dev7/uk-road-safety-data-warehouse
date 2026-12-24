@@ -9,3 +9,4 @@ obj/
 # Data
 data/*.csv
 data/*.zip
+*.bim_user.settings
